@@ -11,14 +11,13 @@ import SimBundleSpec from '../../specs/mev-share/_mev_simBundle.mdx';
 
 ## Interact directly with the Flashbots RPC endpoint
 
-Advanced users can interact with the RPC endpoint at `relay.flashbots.net`, or one of the testnet URLs below.
+Advanced users can interact with the RPC endpoint at `relay.flashbots.net`.
 
 ### Bundle Relay URLS
 
 | Network  | URL                                      |
 | -------- | ---------------------------------------- |
 | Mainnet  | `https://relay.flashbots.net`            |
-| Sepolia  | `https://relay-sepolia.flashbots.net`    |
 
 The API provides JSON-RPC methods for interfacing with Flashbots. Below are some of the restrictions:
 
@@ -95,7 +94,7 @@ example with `builders`:
       "blockNumber": "0xb63dcd",
       "minTimestamp": 0,
       "maxTimestamp": 1615920932,
-      "builders": ["builder0x69"]
+      "builders": ["Titan"]
     }
   ]
 }
